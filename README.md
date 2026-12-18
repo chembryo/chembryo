@@ -5,6 +5,8 @@ $\color{#B8D6C2}OUR\spaceㅤDISCORD:$ $\color{#D6C390}@chembryo.$ ㅤ $\color{#F
  $\color{#B8D6C2}Our\spaceㅤsubsystem\spaceㅤis$ ㅤ $\color{#BCE072}GlassClass.$ ![Alt text](brba.png) ![Alt text](BCS.png) 
  
  $\color{#B8D6C2}Our\space retrograde\space system\space is\space$ $\color{#F5BE6E}CrimeWring.$ ![Alt text](WG.png)
+
+ $\color{#B8D6C2}Our\space animated\space system\space is\space$ $\color{#F14B72}Hell's Keys.$
  ㅤ
  
 ㅤㅤ   ㅤ             ㅤ  ㅤ  ㅤ ㅤ        ㅤㅤㅤ    ㅤ ㅤ ㅤㅤ ㅤㅤㅤㅤㅤ ㅤㅤㅤ $\color{#BED4C8}[PT\spaceㅤBOUNDARIES]$
