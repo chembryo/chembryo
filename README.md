@@ -1,12 +1,12 @@
 <img width="24" height="24" alt="image" src="https://github.com/user-attachments/assets/30557a53-e316-4a76-8e1f-da69c6a070c9" /> <img width="24" height="24" alt="image" src="https://github.com/user-attachments/assets/f145e4bd-6dde-47d9-915c-e38d1610e885" /> 
 
-$\color{#B8D6C2}OUR\spaceㅤDISCORD:$ $\color{#D6C390}@chembryo.$ ㅤ $\color{#F53131}AsylumSkin$ ㅤ $\color{#E08680}is\spaceㅤthe\spaceㅤname\spaceㅤof\spaceㅤour\spaceㅤsystem.$ ![Alt text](outlastsrs.png) ![Alt text](TOT.png) 
+$\color{#B8D6C2}OUR\spaceㅤDISCORD:$ $\color{#D6C390}@chembryo.$ ㅤ $\color{#F53131}AsylumSkin$ ㅤ $\color{#E08680}is\spaceㅤthe\spaceㅤname\spaceㅤof\spaceㅤour\space main\space system.$ ![Alt text](outlastsrs.png) ![Alt text](TOT.png) 
  
  $\color{#B8D6C2}Our\spaceㅤsubsystem\spaceㅤis$ ㅤ $\color{#BCE072}GlassClass.$ ![Alt text](brba.png) ![Alt text](BCS.png) 
  
  $\color{#B8D6C2}Our\space retrograde\space system\space is\space$ $\color{#F5BE6E}CrimeWring.$ ![Alt text](WG.png)
 
- $\color{#B8D6C2}Our\space animated\space system\space is\space$ $\color{#F14B72}Hell's Keys.$
+ $\color{#B8D6C2}Our\space animated\space system\space is\space$ $\color{#F14B72}Hell's\space Keys.$
  ㅤ
  
 ㅤㅤ   ㅤ             ㅤ  ㅤ  ㅤ ㅤ        ㅤㅤㅤ    ㅤ ㅤ ㅤㅤ ㅤㅤㅤㅤㅤ ㅤㅤㅤ $\color{#BED4C8}[PT\spaceㅤBOUNDARIES]$
