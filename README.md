@@ -6,7 +6,7 @@ $\color{#B8D6C2}OUR\spaceㅤDISCORD:$ $\color{#D6C390}@chembryo.$ ㅤ $\color{#F
  
  $\color{#B8D6C2}Our\space retrograde\space system\space is\space$ $\color{#F5BE6E}CrimeWring.$ ![Alt text](WG.png)
 
- $\color{#B8D6C2}Our\space animated\space system\space is\space$ $\color{#F14B72}Hell's\space Keys.$ ![Alt text](image_2026-12-18_085509678.png)
+ $\color{#B8D6C2}Our\space animated\space system\space is\space$ $\color{#F14B72}Hell's\space Keys.$
  ㅤ
  
 ㅤㅤ   ㅤ             ㅤ  ㅤ  ㅤ ㅤ        ㅤㅤㅤ    ㅤ ㅤ ㅤㅤ ㅤㅤㅤㅤㅤ ㅤㅤㅤ $\color{#BED4C8}[PT\spaceㅤBOUNDARIES]$
